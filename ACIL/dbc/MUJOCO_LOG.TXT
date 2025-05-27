@@ -1,0 +1,9 @@
+Fri Jan 24 10:44:36 2025
+ERROR: GLEW initalization error: Missing GL version
+
+Fri Jan 24 10:44:54 2025
+ERROR: GLEW initalization error: Missing GL version
+
+Fri Jan 24 10:51:40 2025
+ERROR: GLEW initalization error: Missing GL version
+

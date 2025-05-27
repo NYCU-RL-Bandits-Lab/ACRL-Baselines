@@ -1,0 +1,263 @@
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve1.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve1.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve1.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve2.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve2.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve2.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve3.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve3.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_curve3.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_final.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_final.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0001 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/logs_wipel205_final.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.5 \
+    --constraint_type='l2'

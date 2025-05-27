@@ -1,0 +1,198 @@
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.3 \
+    --constraint_type='box'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.3 \
+    --constraint_type='box'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.3 \
+    --constraint_type='box'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.5 \
+    --constraint_type='box'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.5 \
+    --constraint_type='box'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.5 \
+    --constraint_type='box'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=0 \
+    --constraint_val=0.7 \
+    --constraint_type='box'
+
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=1 \
+    --constraint_val=0.7 \
+    --constraint_type='box'
+    
+python dbc/main.py \
+    --alg=bc \
+    --bc-num-epochs=2000 \
+    --bc-state-norm=True \
+    --clip-actions=True \
+    --cuda=True \
+    --env-name=Wipe \
+    --eval-interval=8000 \
+    --eval-num-processes=1 \
+    --log-interval=200 \
+    --lr=0.0002 \
+    --normalize-env=False \
+    --num-eval=30 \
+    --num-render=0 \
+    --prefix=bc \
+    --save-interval=100000 \
+    --traj-load-path=./expert_datasets/wipe500step_10_OSC_POSITION.pth \
+    --hidden-dim 256 \
+    --seed=2 \
+    --constraint_val=0.7 \
+    --constraint_type='box'
+
