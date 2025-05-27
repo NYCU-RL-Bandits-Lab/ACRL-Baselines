@@ -1,6 +1,6 @@
 # ACIL
 
-Implementation of DTWIL (MPCIL).
+Implementation of DTWIL.
 ## Installation
 
 1. To install from scratch using Anaconda, use the following
