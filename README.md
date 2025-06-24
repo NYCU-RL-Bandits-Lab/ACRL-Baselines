@@ -51,8 +51,6 @@ python mbexp_dtwil.py -env halfcheetah -constraint_ub 0.5 -constraint_type box -
 To run BC with original or surrogate expert data, you need to move the surrogate expert data to /dbc/expert_datasets first. Then, you go into /dbc and run bash file in dbc/runs, and also make sure the path file is correct.
 
 ```
-bash runs/DTWIL_halfcheetah_box.sh
-cd dbc
 bash runs/halfcheetah/bc_box.sh # BC using original expert data
 bash runs/halfcheetah/dtwil_box.sh # BC using surrogate expert data
 ```
