@@ -8,12 +8,12 @@ Most of Imitation Learning Method do not consider action-constrained setting. We
 
 | **Names** | ACRL/ ACIL | Paper |
 |-----------|------|------|
-| DTWIL | ACIL | [Paper]() |
-| BC    | ACIL | [Paper]() |
-| BCO   | ACIL | [Paper]() |
-| GAIfO | ACIL | [Paper]() |
-| OPOLO | ACIL | [Paper]() |
-| ARAM  | ACRL | [Paper]() |
+| DTWIL | ACIL | [Paper] |
+| BC    | ACIL | [Paper] |
+| BCO   | ACIL | [Paper] |
+| GAIfO | ACIL | [Paper] |
+| OPOLO | ACIL | [Paper] |
+| ARAM  | ACRL | [Paper] |
 
 ## Installation
 
