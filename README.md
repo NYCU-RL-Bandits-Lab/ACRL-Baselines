@@ -4,14 +4,16 @@ ACRL-Baselines is a library of Action-Constrained Reinforcement Learning (ACRL) 
 
 ## Implemented Algorithms
 
+Most of Imitation Learning Method do not consider action-constrained setting. We modify existing IL methods to follow action-constrained setting by incorporating a projection layer for these methods.
+
 | **Names** | ACRL/ ACIL | Paper |
 |-----------|------|------|
-| DTWIL     | ACIL | link |
-| BC + P    | ACIL | link |
-| BCO + P   | ACIL | link |
-| GAIfO + P | ACIL | link |
-| OPOLO + P | ACIL | link |
-| ARAM      | ACRL | link |
+| DTWIL | ACIL | link |
+| BC    | ACIL | link |
+| BCO   | ACIL | link |
+| GAIfO | ACIL | link |
+| OPOLO | ACIL | link |
+| ARAM  | ACRL | link |
 
 ## Installation
 
