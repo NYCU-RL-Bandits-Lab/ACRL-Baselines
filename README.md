@@ -8,6 +8,7 @@ ACRL-Baselines is a library of Action-Constrained Reinforcement Learning (ACRL) 
 ## Implemented Algorithms
 
 | **Names** | ACRL/ ACIL | Paper |
+|-----------|------|------|
 | DTWIL     | ACIL | link |
 | BC + P    | ACIL | link |
 | BCO + P   | ACIL | link |
