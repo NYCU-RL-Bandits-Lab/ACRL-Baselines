@@ -17,9 +17,7 @@ ACRL-Baselines is a library of Action-Constrained Reinforcement Learning (ACRL) 
 
 ### Action-Constrained Imitation Learning
 To install ACIL library from scratch using Anaconda, please install prerequisite by following this guideline.
-
-
-use the following commands.
+After installing the prerequistie, use the following commands.
 ```
 conda env create -f environment.yml
 conda activate DTWIL
