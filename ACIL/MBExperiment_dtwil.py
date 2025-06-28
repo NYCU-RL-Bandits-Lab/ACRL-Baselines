@@ -115,7 +115,7 @@ class MBExperiment_dtwil:
         expert_s1 = []
         expert_a = []
 
-        elif self.envid == 'maze2d-medium-v1':
+        if self.envid == 'maze2d-medium-v1':
             start_idx = 0
             for i in range(len(expert_actions)-1):
                 if not torch.all(expert_obs[i+1].eq(expert_next_obs[i])):
