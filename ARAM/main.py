@@ -104,12 +104,11 @@ def run():
         f'MOSAC-set{args.prefer}-buf{args.buf_num}-seed{args.seed}_freq{args.q_freq}')
     run_name = f"{args.env_id}__seed{args.seed}__{int(time.time())}__{args.prob_id}__MOSAC__buf{args.buf_num}__set{args.prefer}__{args.action_sample_number}__{args.augement_action_sample_number}__{args.augment_ratio}__ver{args.ver_number}__{args.wandb_info}"
     tags = args.wandb_tags
-    wandb.login(key='901bb9f061cd7a361b05f301d6b5240177dcaaf9')
     run = wandb.init(
         name=run_name,
         dir='/tmp',
         project=args.wandb_project_name,
-        entity="rl_redway",
+        entity=args.wandb_entity,
         tags=tags,
         config=vars(args),
         sync_tensorboard=True,  # auto-upload sb3's tensorboard metrics
