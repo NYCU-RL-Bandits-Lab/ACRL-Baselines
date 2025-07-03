@@ -44,6 +44,7 @@ cd ACIL
 python mbexp_dtwil.py -env halfcheetah -constraint_ub 0.5 -constraint_type box -criteria dtw -obs_clip 17 -arc_beta 0 -arc_step 0 -seed 0
 ```
 ### BC
+First of all, setup Weights and Biases by first logging in with wandb login <YOUR_API_KEY> and then editing config.yaml with your W&B username and project name.
 To run BC with original expert data, go into /dbc and run bash file in dbc/runs:
 
 ```
@@ -56,6 +57,8 @@ To run BC with surrogate expert data, you need to move the surrogate expert data
 cd ACIL/dbc
 bash runs/halfcheetah/dtwil_box.sh # BC using surrogate expert data
 ```
+
+
 ### BCO/GAIfO/OPOLO
 Run BCO on the HalfCheetah-v2 task with box constraint, using 5 expert trajectories, seed = 1:
 ```
