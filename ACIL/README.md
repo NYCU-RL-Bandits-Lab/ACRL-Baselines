@@ -3,6 +3,15 @@
 Implementation of DTWIL.
 ## Installation
 
+### Install MuJoCo
+
+Pleaase follow instructions below or refer to [this](https://github.com/openai/mujoco-py) official instruction.
+
+1. Download the MuJoCo version 2.1 binaries for
+   [Linux](https://mujoco.org/download/mujoco210-linux-x86_64.tar.gz) or
+   [OSX](https://mujoco.org/download/mujoco210-macos-x86_64.tar.gz).
+1. Extract the downloaded `mujoco210` directory into `~/.mujoco/mujoco210`.
+
 ### Action-Constrained Imitation Learning
 To install ACIL library from scratch using Anaconda, please install prerequisite by following this guideline.
 After installing the prerequistie, use the following commands.
