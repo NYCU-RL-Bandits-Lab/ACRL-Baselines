@@ -1,66 +1,65 @@
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
-    --eval-interval=8000 \
+    --env-name=Hopper-v2 \
+    --eval-interval=4000 \
     --eval-num-processes=1 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
-    --num-render=0 \
+    --num-eval=2 \
+    --num-render=2 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe_box_final_mix.pth \
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=0 \
-    --constraint_val=0.3\
+    --constraint_val=0.9\
     --constraint_type='box'
 
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
-    --eval-interval=8000 \
+    --env-name=Hopper-v2 \
+    --eval-interval=4000 \
     --eval-num-processes=1 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
-    --num-render=0 \
+    --num-eval=2 \
+    --num-render=2 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe_box_final_mix.pth \
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=1 \
-    --constraint_val=0.3\
+    --constraint_val=0.9\
     --constraint_type='box'
-    
+
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
-    --eval-interval=8000 \
+    --env-name=Hopper-v2 \
+    --eval-interval=4000 \
     --eval-num-processes=1 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
-    --num-render=0 \
+    --num-eval=2 \
+    --num-render=2 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe_box_final_mix.pth\
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=2 \
-    --constraint_val=0.3\
+    --constraint_val=0.9\
     --constraint_type='box'
-

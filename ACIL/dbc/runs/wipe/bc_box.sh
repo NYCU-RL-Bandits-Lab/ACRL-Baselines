@@ -5,7 +5,7 @@ python dbc/main.py \
     --clip-actions=True \
     --cuda=True \
     --env-name=Wipe \
-    --eval-interval=10000 \
+    --eval-interval=8000 \
     --eval-num-processes=1 \
     --log-interval=200 \
     --lr=0.0001 \
@@ -14,10 +14,10 @@ python dbc/main.py \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/logs_wipebox03_final.pth \
-    --hidden-dim 128 \
+    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --hidden-dim 256 \
     --seed=0 \
-    --constraint_val=0.3 \
+    --constraint_val=0.3\
     --constraint_type='box'
 
 python dbc/main.py \
@@ -36,12 +36,12 @@ python dbc/main.py \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/logs_wipebox03_final.pth\
-    --hidden-dim 128 \
+    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --hidden-dim 256 \
     --seed=1 \
-    --constraint_val=0.3 \
+    --constraint_val=0.3\
     --constraint_type='box'
-
+    
 python dbc/main.py \
     --alg=bc \
     --bc-num-epochs=2000 \
@@ -58,9 +58,9 @@ python dbc/main.py \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/logs_wipebox03_final.pth\
-    --hidden-dim 128 \
+    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --hidden-dim 256 \
     --seed=2 \
-    --constraint_val=0.3 \
+    --constraint_val=0.3\
     --constraint_type='box'
 

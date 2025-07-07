@@ -1,66 +1,67 @@
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
+    --env-name=Hopper-v2 \
     --eval-interval=8000 \
-    --eval-num-processes=1 \
+    --eval-num-processes=10 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
+    --num-eval=10 \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=0 \
-    --constraint_val=0.1 \
-    --constraint_type='l2'
+    --constraint_val=10 \
+    --constraint_type='state'
 
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
+    --env-name=Hopper-v2 \
     --eval-interval=8000 \
-    --eval-num-processes=1 \
+    --eval-num-processes=10 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
+    --num-eval=10 \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=1 \
-    --constraint_val=0.1 \
-    --constraint_type='l2'
+    --constraint_val=10 \
+    --constraint_type='state'
+
 
 python dbc/main.py \
     --alg=bc \
-    --bc-num-epochs=2000 \
+    --bc-num-epochs=4000 \
     --bc-state-norm=True \
     --clip-actions=True \
     --cuda=True \
-    --env-name=Wipe \
+    --env-name=Hopper-v2 \
     --eval-interval=8000 \
-    --eval-num-processes=1 \
+    --eval-num-processes=10 \
     --log-interval=200 \
     --lr=0.0001 \
     --normalize-env=False \
-    --num-eval=30 \
+    --num-eval=10 \
     --num-render=0 \
     --prefix=bc \
     --save-interval=100000 \
-    --traj-load-path=./expert_datasets/wipe500step_10.pth \
+    --traj-load-path=./expert_datasets/hopper_5000_valuedice.pth \
     --hidden-dim 256 \
     --seed=2 \
-    --constraint_val=0.1 \
-    --constraint_type='l2'
+    --constraint_val=10 \
+    --constraint_type='state'
 
