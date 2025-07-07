@@ -27,13 +27,18 @@ cd d4rl
 pip install -e .
 cd ../ACIL/dbc/rl-toolkit
 pip install -e .
-cd ../opolo-baselines
+cd ../../opolo-baselines
 pip install -e .
 pip install mpi4py
 
 ```
 
 ## Running 
+Run the following 2 commands each time opening a new terminal
+```
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/jimmywu/.mujoco/mujoco210/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/nvidia
+```
 
 ### DTWIL
 To generate surrogate expert data (the MPC part), run mbexp_dtwil.py.
