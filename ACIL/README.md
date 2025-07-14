@@ -17,8 +17,7 @@ To install ACIL library from scratch using Anaconda, please install prerequisite
 After installing the prerequistie, use the following commands.
 ```
 conda env create -f environment.yml
-conda activate DTWIL
-pip install tensorboard==1.15.0
+conda activate ACRL
 ```
 After installing tensorboard, conda will tell you that there is a conflict caused by tensorboard and tensorflow. Just ignore the warning.
 Let's keep going on.
