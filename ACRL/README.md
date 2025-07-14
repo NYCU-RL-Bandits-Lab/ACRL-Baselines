@@ -76,10 +76,52 @@ Define a custom problem by specifying the environment and action constraints. Th
 
 ---
 
+## Baseline Algorithms
+
+The repository contains the following algorithms for action-constrained reinforcement learning.  
+Our implementation is built on top of [Stable Baselines3](https://stable-baselines3.readthedocs.io/en/master).  
+For the details of the algorithms, please refer to our forthcoming paper.
+
+### TD3 Family
+
+| Algorithm | Description |
+|----------|-------------|
+| **DPro**     | TD3 with critic trained using projected actions |
+| **DPro+**    | DPro with the penalty term |
+| **DPre**     | TD3 with pre-projected actions |
+| **DPre+**    | DPre with penalty term |
+| **DOpt**     | TD3 with optimization layer |
+| **DOpt+**    | DOpt with penalty term |
+| **NFW**      | NFWPO with TD3 techniques (clipped double Q learning, target policy smoothing, delayed policy update) |
+| **DAlpha**   | TD3 with α-projection |
+| **DRad**     | TD3 with radial squashing |
+
+### SAC Family
+
+| Algorithm | Description |
+|----------|-------------|
+| **SPre**     | SAC with pre-projected actions |
+| **SPre+**    | SPre with penalty term |
+| **SAlpha**   | SAC with α-projection |
+| **SRad**     | SAC with radial squashing |
+
+---
+
+## Examples
+
+### Running
+
+You can run any algorithm on a specified problem with logging by executing:
+
+```bash
+python3 -m train --log_dir <log_dir> --prob_id <problem_id> --algo_id <algorithm_id> --seed <seed>
+```
+
+
 ## Reference
 
 - [rltorch](https://github.com/toshikwa/rltorch): A simple framework for reinforcement learning in PyTorch.
-
+- [action-constrained benchmark](https://github.com/omron-sinicx/action-constrained-RL-benchmark/tree/master): Action Constrained Deep RL
 
 ## Citation
 
