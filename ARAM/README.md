@@ -85,3 +85,16 @@ Define a custom problem by specifying the environment and action constraints. Th
 ## Reference
 
 - [rltorch](https://github.com/toshikwa/rltorch): A simple framework for reinforcement learning in PyTorch.
+
+
+## Citation
+
+If you think our program is helpful, you can cite our work:
+
+```
+@inproceedings{hungefficient,
+  title={Efficient Action-Constrained Reinforcement Learning via Acceptance-Rejection Method and Augmented MDPs},
+  author={Hung, Wei and Sun, Shao-Hua and Hsieh, Ping-Chun},
+  booktitle={The Thirteenth International Conference on Learning Representations}
+}
+```
