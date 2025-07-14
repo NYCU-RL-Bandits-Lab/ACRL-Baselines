@@ -28,3 +28,13 @@ Please refer to the respective ACRL and ACIL repositories for detailed installat
 | Hopper | H + B<br>H + M | $$\|a_i\| < 0.9, \quad \forall i$$ <br> $$\sum_{i=1}^3\max (w_ia_i,0)\leq 10$$ |
 | HalfCheetah | HC + B<br>HC + O | $$\|a_i\| < 0.5, \quad \forall i$$ <br> $$\sum_{i=1}^6\|w_ia_i\|\leq 10$$ |
 | Wipe | W + B<br>W + L2 | $$a_1^2+a_2^2+a_3^2\leq 0.5,$$ <br> $$a_4^2+a_5^2+a_6^2\leq 0.05$$ |
+
+## Contact
+
+For questions, bug reports, or collaboration inquiries, please contact:
+
+**Wei Hung**  
+Email: [hwei1048576.cs08@nycu.edu.tw](mailto:hwei1048576.cs08@nycu.edu.tw)  
+
+**Chia-Han Yeh**  
+Email: [errym4a123.cs07@nycu.edu.tw](mailto:errym4a123.cs07@nycu.edu.tw)  
