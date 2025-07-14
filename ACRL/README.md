@@ -92,7 +92,7 @@ For the details of the algorithms, please refer to our forthcoming paper.
 | **DPre+**    | DPre with penalty term |
 | **DOpt**     | TD3 with optimization layer |
 | **DOpt+**    | DOpt with penalty term |
-| **NFW**      | NFWPO with TD3 techniques (clipped double Q learning, target policy smoothing, delayed policy update) |
+| **NFW**      | NFWPO with TD3 techniques [NFWPO](https://proceedings.mlr.press/v161/lin21b.html) |
 | **DAlpha**   | TD3 with α-projection |
 | **DRad**     | TD3 with radial squashing |
 
