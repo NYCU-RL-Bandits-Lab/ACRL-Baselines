@@ -18,7 +18,6 @@ from environments.NSFnet.NSFnet_multiV2 import SimulatedNetworkEnv
 
 from agent import SacAgent
 os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
-os.environ["CUDA_VISIBLE_DEVICES"] = "0,1,2,3"
 os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
 def run():
@@ -61,7 +60,7 @@ def run():
     # You can define configs in the external json or yaml file.
     configs = {
         'num_steps': args.training_steps,
-        'batch_size': args.batch_size,#256
+        'batch_size': args.batch_size,
         'lr': args.lr,
         'hidden_units': args.hidden_sizes,
         'memory_size': 100,
@@ -101,8 +100,8 @@ def run():
     
     log_dir = os.path.join(
         args.log_dir, args.env_id,
-        f'MOSAC-set{args.prefer}-buf{args.buf_num}-seed{args.seed}_freq{args.q_freq}')
-    run_name = f"{args.env_id}__seed{args.seed}__{int(time.time())}__{args.prob_id}__MOSAC__buf{args.buf_num}__set{args.prefer}__{args.action_sample_number}__{args.augement_action_sample_number}__{args.augment_ratio}__ver{args.ver_number}__{args.wandb_info}"
+        f'ARAM-seed{args.seed}_{args.env_id}_{args.prob_id}')
+    run_name = f"{args.env_id}__{args.prob_id}__{args.wandb_info}"
     tags = args.wandb_tags
     run = wandb.init(
         name=run_name,
@@ -111,8 +110,8 @@ def run():
         entity=args.wandb_entity,
         tags=tags,
         config=vars(args),
-        sync_tensorboard=True,  # auto-upload sb3's tensorboard metrics
-        monitor_gym=True,  # auto-upload the videos of agents playing the game
+        sync_tensorboard=True,
+        monitor_gym=True,  
     )
     agent = SacAgent(env=env, log_dir=log_dir, **configs)
     agent.run()
