@@ -24,19 +24,13 @@ The codebase is organized as follows:
 
 ---
 
-## Requirements
-
-- **Python version**: Tested in Python 3.9.12
-- **Operating system**: Tested in Ubuntu 20.04
-- **PyTorch version**: 1.3.1
-
-Install other required packages:
-
-```bash
-pip install -r requirements.txt
+### Action-Constrained Reinforcement Learning
+To install ACRL library from scratch using Anaconda, please install prerequisite by following this guideline.
+After installing the prerequistie, use the following commands.
 ```
-
----
+conda env create -f environment.yml
+conda activate ACRL
+```
 
 ## Basic Usage
 
