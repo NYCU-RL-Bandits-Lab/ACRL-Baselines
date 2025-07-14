@@ -8,12 +8,15 @@ Most of Imitation Learning Method do not consider action-constrained setting. We
 
 | **Names** | ACRL/ ACIL | Paper |
 |-----------|------|------|
-| DTWIL | ACIL | [Paper] |
-| BC    | ACIL | [Paper] |
-| BCO   | ACIL | [Paper] |
-| GAIfO | ACIL | [Paper] |
-| OPOLO | ACIL | [Paper] |
+| DTWIL | ACIL | [Paper](https://openreview.net/pdf?id=NYi9B34E1e) |
+| BC    | ACIL |  |
+| BCO   | ACIL | [Paper](https://arxiv.org/pdf/1805.01954) |
+| GAIfO | ACIL | [Paper](https://arxiv.org/pdf/1807.06158) |
+| OPOLO | ACIL | [Paper](https://proceedings.neurips.cc/paper/2020/hash/92977ae4d2ba21425a59afb269c2a14e-Abstract.html) |
 | ARAM  | ACRL | [Paper] |
+
+Currently, ACRL and ACIL environment setups are separate.
+Please refer to the respective ACRL and ACIL repositories for detailed installation and execution instructions based on your needs.
 
 ## Implemented Action Constraint
 
