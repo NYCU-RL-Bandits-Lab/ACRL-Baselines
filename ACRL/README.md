@@ -123,7 +123,7 @@ python3 -m train --log_dir <log_dir> --prob_id <problem_id> --algo_id <algorithm
 ## Reference
 
 - [rltorch](https://github.com/toshikwa/rltorch): A simple framework for reinforcement learning in PyTorch.
-- [action-constrained benchmark](https://github.com/omron-sinicx/action-constrained-RL-benchmark/tree/master): Action Constrained Deep RL
+- [action-constrained benchmark](https://github.com/omron-sinicx/action-constrained-RL-benchmark/tree/master): The action-constrained benchmark.
 
 ## Citation
 
