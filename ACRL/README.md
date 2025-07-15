@@ -30,6 +30,7 @@ After installing the prerequistie, use the following commands.
 ```
 conda env create -f environment.yml
 conda activate ACRL
+pip install git+https://github.com/benelot/pybullet-gym.git
 ```
 
 ## Basic Usage

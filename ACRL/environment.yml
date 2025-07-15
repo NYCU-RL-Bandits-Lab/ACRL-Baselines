@@ -13,7 +13,7 @@ dependencies:
   - ncurses=6.4=h6a678d5_0
   - openssl=1.1.1w=h7f8727e_0
   - pip=22.3.1=py37h06a4308_0
-  - python=3.7.16=h7a1cb2a_0
+  - python=3.8.16=h7a1cb2a_0
   - readline=8.2=h5eee18b_0
   - setuptools=65.6.3=py37h06a4308_0
   - sqlite=3.45.3=h5eee18b_0
