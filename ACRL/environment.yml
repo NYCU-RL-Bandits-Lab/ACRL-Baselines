@@ -2,25 +2,25 @@ name: ACRL
 channels:
   - defaults
 dependencies:
+  - python=3.8.16
+  - pip=23.3.1  
+  - setuptools<60  
+  - wheel<0.38         
+  - libffi=3.4
+  - ncurses=6.3     
+  - readline=8.1
+  - sqlite=3.40
+  - tk
+  - openssl
+  - zlib
+  - xz
   - _libgcc_mutex=0.1=main
   - _openmp_mutex=5.1=1_gnu
-  - ca-certificates=2024.3.11=h06a4308_0
-  - ld_impl_linux-64=2.38=h1181459_1
-  - libffi=3.4.4=h6a678d5_1
-  - libgcc-ng=11.2.0=h1234567_1
-  - libgomp=11.2.0=h1234567_1
-  - libstdcxx-ng=11.2.0=h1234567_1
-  - ncurses=6.4=h6a678d5_0
-  - openssl=1.1.1w=h7f8727e_0
-  - pip=22.3.1=py37h06a4308_0
-  - python=3.8.16=h7a1cb2a_0
-  - readline=8.2=h5eee18b_0
-  - setuptools=65.6.3=py37h06a4308_0
-  - sqlite=3.45.3=h5eee18b_0
-  - tk=8.6.14=h39e8969_0
-  - wheel=0.38.4=py37h06a4308_0
-  - xz=5.4.6=h5eee18b_1
-  - zlib=1.2.13=h5eee18b_1
+  - ld_impl_linux-64=2.38
+  - libgcc-ng=11.2.0
+  - libgomp=11.2.0
+  - libstdcxx-ng=11.2.0
+  - ca-certificates
   - pip:
       - absl-py==2.1.0
       - aiohttp==3.8.6
@@ -67,13 +67,13 @@ dependencies:
       - fonttools==4.38.0
       - frozenlist==1.3.3
       - future==0.18.2
-      - gast==0.2.2
+      - gast==0.3.3
       - gdown==4.7.3
       - gitdb2==2.0.6
       - gitpython==3.0.5
       - glfw==1.8.7
       - google==3.0.0
-      - google-auth==2.30.0
+      - google-auth==1.6.3
       - google-auth-oauthlib==0.4.6
       - google-pasta==0.1.8
       - gql==0.1.0
@@ -83,7 +83,6 @@ dependencies:
       - gym==0.19.0
       - gym-minigrid==1.0.3
       - gym-notices==0.0.8
-      - gymnasium==0.28.1
       - h5py==2.10.0
       - hydra-core==1.3.2
       - idna==2.8
@@ -121,7 +120,7 @@ dependencies:
       - multidict==6.0.5
       - networkx==2.6.3
       - numba==0.56.4
-      - numpy==1.21.6
+      - numpy==1.18
       - numpydoc==1.5.0
       - nvidia-cublas-cu11==11.10.3.66
       - nvidia-cuda-nvrtc-cu11==11.7.99
@@ -195,20 +194,20 @@ dependencies:
       - sphinxcontrib-qthelp==1.0.3
       - sphinxcontrib-serializinghtml==1.1.5
       - subprocess32==3.5.4
-      - tensorflow==1.13.1
-      - tensorflow-estimator==1.13.0
+      - tensorflow==2.2.1
+      - tensorflow-estimator==2.2.0
       - tensorflow-io-gcs-filesystem==0.34.0
       - termcolor==1.1.0
       - threadpoolctl==3.1.0
       - tifffile==2021.11.2
       - tomli==2.0.1
-      - torch==1.13.1
-      - torchvision==0.14.1
+      - torch==2.3.0
+      - torchvision==0.18.0
       - tqdm==4.40.2
       - traitlets==5.9.0
       - tslearn==0.6.3
       - typing==3.7.4.3
-      - typing-extensions==4.7.1
+      - typing-extensions==4.8.0
       - urllib3==1.25.7
       - wandb==0.8.19
       - watchdog==0.9.0
@@ -218,4 +217,3 @@ dependencies:
       - yarl==1.9.4
       - zipp==3.15.0
       - tensorboard
-      - git+https://github.com/ku2482/rltorch
